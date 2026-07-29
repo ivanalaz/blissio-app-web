@@ -9,6 +9,11 @@ const appRoot = path.dirname(fileURLToPath(import.meta.url));
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  images: {
+    // Next 16 requires an explicit allowlist; 90 is used by the hero background,
+    // where q75 re-encoding of an already-compressed source was visibly soft.
+    qualities: [75, 90],
+  },
   turbopack: {
     root: appRoot,
     // PostCSS can resolve from the repo root in a folder layout like `blissio-app/web/`;

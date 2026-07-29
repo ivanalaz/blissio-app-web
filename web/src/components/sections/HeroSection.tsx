@@ -1,5 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 
+import heroBg from "@/assets/images/hero-bg.webp";
 import { PhoneMockup } from "@/components/ui/PhoneMockup";
 
 export function HeroSection() {
@@ -9,6 +11,37 @@ export function HeroSection() {
       style={{ backgroundColor: "#0D0C0B" }}
       aria-labelledby="hero-heading"
     >
+      {/*
+        The image is 16:9, so on a 16:9 screen `cover` fits it edge to edge and
+        object-position has no slack to pan — it only bites once the window is
+        narrower than 16:9. translate-x is what nudges the framing on every large
+        screen; the strip it exposes on the left sits under the opaque part of the
+        gradient below. `sizes` overstates the mobile width because a portrait
+        `cover` crop renders the image far wider than the viewport.
+      */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 opacity-45 md:translate-x-[5%]"
+      >
+        <Image
+          src={heroBg}
+          alt=""
+          fill
+          priority
+          quality={90}
+          sizes="(max-width: 768px) 250vw, 100vw"
+          className="object-cover object-[65%_center] md:object-[45%_center]"
+        />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "linear-gradient(to right, #0D0C0B 38%, rgba(13, 12, 11, 0.55) 65%, transparent 100%)",
+        }}
+      />
+
       <div className="relative mx-auto w-full max-w-[1280px] px-6 py-20 lg:px-12">
         <div className="relative max-w-[680px] lg:ml-[10%]">
           <p
@@ -50,7 +83,7 @@ export function HeroSection() {
           </p> */}
         </div>
 
-        <PhoneMockup />
+        {/* <PhoneMockup /> */}
       </div>
     </section>
   );
