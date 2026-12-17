@@ -14,6 +14,25 @@ const nextConfig: NextConfig = {
     // where q75 re-encoding of an already-compressed source was visibly soft.
     qualities: [75, 90],
   },
+  async redirects() {
+    return [
+      {
+        source: "/project567/privacy",
+        destination: "/en/project567/privacy",
+        permanent: false,
+      },
+      {
+        source: "/project567/terms",
+        destination: "/en/project567/terms",
+        permanent: false,
+      },
+      {
+        source: "/project567/delete-account",
+        destination: "/en/project567/delete-account",
+        permanent: false,
+      },
+    ];
+  },
   turbopack: {
     root: appRoot,
     // PostCSS can resolve from the repo root in a folder layout like `blissio-app/web/`;
