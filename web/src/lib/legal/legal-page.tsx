@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 
 import { LegalDocument } from "@/components/legal/LegalDocument";
+import { LegalLanguageSwitch } from "@/components/legal/LegalLanguageSwitch";
 import { loadLegalMarkdown } from "@/lib/legal/load-document";
-import type { LegalLocale } from "@/lib/legal/locale";
+import type { LegalLocale, LegalSlug } from "@/lib/legal/locale";
 
-export type LegalSlug = "privacy" | "terms" | "delete-account";
+export type { LegalSlug };
 
 export function metadataFor(lang: LegalLocale, slug: LegalSlug): Metadata {
   const document = loadLegalMarkdown(`${slug}-${lang}.md`);
@@ -30,5 +31,10 @@ export function metadataFor(lang: LegalLocale, slug: LegalSlug): Metadata {
 
 export function LegalPage({ lang, slug }: { lang: LegalLocale; slug: LegalSlug }) {
   const document = loadLegalMarkdown(`${slug}-${lang}.md`);
-  return <LegalDocument markdown={document.markdown} lang={lang} />;
+  return (
+    <>
+      <LegalLanguageSwitch lang={lang} slug={slug} />
+      <LegalDocument markdown={document.markdown} lang={lang} />
+    </>
+  );
 }
