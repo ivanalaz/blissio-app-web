@@ -1,7 +1,7 @@
 # Brisanje naloga
 
 **Aplikacija:** Project 5,6,7,...  
-**Poslednje ažuriranje:** 17. decembar 2026.
+**Poslednje ažuriranje:** 30. decembar 2026.
 
 Korisnici aplikacije **Project 5,6,7,...** mogu da obrišu nalog u aplikaciji ili da od Udruženja zatraže brisanje emailom. Aplikacija potvrđuje uspeh tek kada je prijava uklonjena. Lični podaci se maskiraju. Evidencija prisustva i uplata ostaje.
 
@@ -35,7 +35,7 @@ Aplikacija javlja da je nalog obrisan tek pošto je prijava obrisana. Ako taj ko
 Kada se brisanje završi:
 
 - Prijava se briše.
-- Profil se maskira. Prikazano ime se zamenjuje, a email, telefon, datum rođenja, tekst o alergijama i profilna fotografija se brišu.
+- Profil se maskira. Prikazano ime se zamenjuje, a email, telefon, datum rođenja, tekst o alergijama i profilna fotografija se brišu. Sačuvani fajl profilne fotografije se briše.
 - Uloge, veze sa grupama, push tokeni, podešavanja obaveštenja i veze roditelja ili deteta se uklanjaju.
 - Napomene u slobodnom tekstu na evidenciji uplata i članstva zamenjuju se tako da se prvobitni tekst više ne čuva.
 

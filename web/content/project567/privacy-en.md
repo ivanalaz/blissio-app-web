@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **App:** Project 5,6,7,...  
-**Last updated:** December 17, 2026
+**Last updated:** December 30, 2026
 
 This Privacy Policy explains how **„Пројекат 5,6,7,...“**, an association registered in Serbia (the “Association”, “we”, “us”), processes personal data through the **Project 5,6,7,...** mobile application (the “App”). The App supports the activities of a single dance association. Its features depend on a user’s assigned role, such as administrator, instructor, student, or parent/guardian.
 
@@ -22,6 +22,7 @@ The Association is the data controller for data used to operate the studio. Tech
 Depending on your role and the features you use, this may include:
 
 - **Account and profile:** first and last name, email address, phone number if provided, date of birth, profile photo if uploaded, assigned roles, and preferences. Authentication uses Supabase Auth; the Association does not store readable passwords.
+- **Profile photo:** optional. If you add one, the App asks for camera or photo-library access so you can take a photo or choose one from the device. The photo is stored in a private storage area used by the App. It is not published on the public website. You can replace it later from your profile.
 - **Membership and activities:** groups, class schedules, membership and its status, attendance and absences, private (“solo”) slots, bookings, and rescheduled or cancelled classes.
 - **Fees and records:** amounts and statuses of charges and payments, relevant periods, and necessary notes. The App shows the Association’s records and is not itself a banking service.
 - **Parents and children:** parent/guardian–child relationships, child profiles, and activities needed for authorized use of the App.
@@ -40,6 +41,8 @@ Depending on the processing activity, the legal basis may include obligations ar
 
 The administrator may access information needed to manage the Association. Instructors may access information needed for their assigned groups and duties. Students may access their permitted information, and parents/guardians may access information about linked children, according to their authorization. Access restrictions are enforced through server-side rules as well as the App interface.
 
+A profile photo is visible in the App to you and to signed-in members who have studio access. A person who is still waiting for approval, or whose studio access has been removed, can see their own photo.
+
 Allergy text can be saved only through the consent step in the App, by the member or by a parent or guardian for a child. A direct write of the allergy column is rejected. When staff open a member’s details, the App returns a consent status: consent given, consent not recorded, or that the allergy information was withdrawn on a date. That screen does not include the withdrawn wording, and it does not show who gave consent.
 
 ## 5. Technical service providers and transfers
@@ -52,7 +55,7 @@ Some providers may process data outside Serbia. Any such transfer must meet appl
 
 Account and active membership data is retained for as long as necessary for the stated purposes and while a valid legal basis exists. If an administrator removes someone from the studio, **studio access may end while the account remains** so the person can sign in to manage the account, request re-entry, or delete it.
 
-Account deletion is a separate process. The App confirms that the account was deleted only when the sign-in itself is gone. Personal data on the profile is masked: the name is replaced, and email, phone, date of birth, allergy text, and the profile photo are cleared. Roles, group links, push tokens, and parent or child links are removed. Free-text notes on payment and membership records are replaced so the original wording is no longer stored. Attendance records are kept. Payment history is kept, including amounts, dates, and status, under that masked profile. If the sign-in cannot be deleted, the App does not report success. Copies held in a provider backup may remain until that backup cycle ends.
+Account deletion is a separate process. The App confirms that the account was deleted only when the sign-in itself is gone. Personal data on the profile is masked: the name is replaced, and email, phone, date of birth, allergy text, and the profile photo are cleared. The stored profile-photo file is deleted. Roles, group links, push tokens, and parent or child links are removed. Free-text notes on payment and membership records are replaced so the original wording is no longer stored. Attendance records are kept. Payment history is kept, including amounts, dates, and status, under that masked profile. If the sign-in cannot be deleted, the App does not report success. Copies held in a provider backup may remain until that backup cycle ends.
 
 ## 7. Children and parents/guardians
 

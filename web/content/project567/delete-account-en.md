@@ -1,7 +1,7 @@
 # Delete Your Account
 
 **App:** Project 5,6,7,...  
-**Last updated:** December 17, 2026
+**Last updated:** December 30, 2026
 
 Users of the **Project 5,6,7,...** mobile application may delete their account in the App or ask the Association to delete it by email. The App confirms success only when the sign-in account is gone. Personal details are masked. Attendance and payment history are kept.
 
@@ -35,7 +35,7 @@ The App reports the account as deleted only after the sign-in account is deleted
 When deletion completes:
 
 - The sign-in account is deleted.
-- The profile is masked. The displayed name is replaced, and email, phone, date of birth, allergy text, and the profile photo are cleared.
+- The profile is masked. The displayed name is replaced, and email, phone, date of birth, allergy text, and the profile photo are cleared. The stored profile-photo file is deleted.
 - Roles, group links, push tokens, notification preferences, and parent or child links are removed.
 - Free-text notes on payment and membership records are replaced so the original wording is no longer stored.
 

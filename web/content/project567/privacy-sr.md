@@ -1,7 +1,7 @@
 # Politika privatnosti
 
 **Aplikacija:** Project 5,6,7,...  
-**Poslednje ažuriranje:** 17. decembar 2026.
+**Poslednje ažuriranje:** 30. decembar 2026.
 
 Ova Politika privatnosti objašnjava kako udruženje **„Пројекат 5,6,7,...“** („Udruženje“, „mi“) obrađuje podatke o ličnosti u okviru mobilne aplikacije **Project 5,6,7,...** („Aplikacija“). Aplikacija služi za organizaciju aktivnosti jednog plesnog udruženja i omogućava funkcije koje zavise od uloge korisnika (administrator, instruktor, polaznik i roditelj/staratelj).
 
@@ -22,6 +22,7 @@ Udruženje je rukovalac podacima koji se obrađuju radi rada studija. Tehnički 
 U zavisnosti od uloge i korišćenih funkcija, to mogu biti:
 
 - **Nalog i profil:** ime i prezime, email adresa, telefon ako je unet, datum rođenja, fotografija profila ako je postavljena, korisničke uloge i podešavanja. Autentifikacija se obavlja preko Supabase Auth; Udruženje ne čuva lozinke u čitljivom obliku.
+- **Fotografija profila:** nije obavezna. Ako je dodate, aplikacija traži pristup kameri ili galeriji da biste snimili fotografiju ili je izabrali sa uređaja. Fotografija se čuva u privatnom skladištu koje koristi aplikacija. Ne objavljuje se na javnom sajtu. Kasnije je možete zameniti iz profila.
 - **Članstvo i aktivnosti:** grupe, raspored časova, članstvo i njegov status, evidencija prisustva/odsustva, individualni („solo“) termini, rezervacije i promenjeni ili otkazani termini.
 - **Članarine i evidencije:** iznosi i statusi zaduženja i uplata, period na koji se odnose i potrebne napomene. Aplikacija prikazuje evidencije udruženja; sama po sebi ne predstavlja bankarsku uslugu.
 - **Roditelji i deca:** povezanost roditelja/staratelja i deteta, podaci o detetu i njegove aktivnosti potrebne da roditelj i ovlašćeni članovi studija koriste odgovarajuće funkcije.
@@ -40,6 +41,8 @@ U zavisnosti od konkretne obrade, pravni osnov može biti izvršavanje obaveza k
 
 Administrator može pristupiti podacima potrebnim za upravljanje radom Udruženja. Instruktori imaju pristup informacijama potrebnim za njihove dodeljene grupe i aktivnosti. Polaznici imaju pristup svojim dozvoljenim informacijama, a roditelji/staratelji informacijama o povezanoj deci, u skladu sa ovlašćenjima. Pristup ne zavisi samo od prikaza u aplikaciji, već i od serverskih pravila autorizacije.
 
+Fotografija profila vidljiva je u aplikaciji vama i prijavljenim članovima koji imaju pristup studiju. Osoba koja još čeka odobrenje, ili kojoj je pristup studiju uklonjen, može da vidi svoju fotografiju.
+
 Tekst o alergijama može da se sačuva samo kroz korak pristanka u aplikaciji, i to član, ili roditelj ili staratelj za dete. Neposredan upis u kolonu o alergijama se odbija. Kada osoblje otvori detalje člana, aplikacija vraća status pristanka: saglasnost data, saglasnost nije zabeležena, ili da su podaci o alergijama povučeni određenog datuma. Taj prikaz ne sadrži povučeni tekst i ne pokazuje ko je dao pristanak.
 
 ## 5. Ko pruža tehničke usluge?
@@ -52,7 +55,7 @@ Pojedini pružaoci usluga mogu obrađivati podatke van Srbije. Takvi prenosi mor
 
 Podatke naloga i aktivnog članstva čuvamo dok su potrebni za navedene svrhe i dok postoji pravni osnov za obradu. Ako administrator ukloni osobu iz studija, **pristup studiju može prestati, ali nalog i dalje postoji**: korisnik može da se prijavi radi upravljanja nalogom, zahteva za povratak ili brisanja naloga.
 
-Brisanje naloga je zasebna radnja. Aplikacija potvrđuje da je nalog obrisan tek kada je sama prijava uklonjena. Lični podaci na profilu se maskiraju: ime se zamenjuje, a email, telefon, datum rođenja, tekst o alergijama i profilna fotografija se brišu. Uloge, veze sa grupama, push tokeni i veze roditelja ili deteta se uklanjaju. Napomene u slobodnom tekstu na evidenciji uplata i članstva zamenjuju se tako da se prvobitni tekst više ne čuva. Evidencija prisustva ostaje. Evidencija uplata ostaje, uključujući iznose, datume i status, uz taj maskirani profil. Ako prijava ne može da se obriše, aplikacija ne javlja uspeh. Primerci u rezervnoj kopiji pružaoca usluge mogu ostati do kraja tog ciklusa čuvanja.
+Brisanje naloga je zasebna radnja. Aplikacija potvrđuje da je nalog obrisan tek kada je sama prijava uklonjena. Lični podaci na profilu se maskiraju: ime se zamenjuje, a email, telefon, datum rođenja, tekst o alergijama i profilna fotografija se brišu. Sačuvani fajl profilne fotografije se briše. Uloge, veze sa grupama, push tokeni i veze roditelja ili deteta se uklanjaju. Napomene u slobodnom tekstu na evidenciji uplata i članstva zamenjuju se tako da se prvobitni tekst više ne čuva. Evidencija prisustva ostaje. Evidencija uplata ostaje, uključujući iznose, datume i status, uz taj maskirani profil. Ako prijava ne može da se obriše, aplikacija ne javlja uspeh. Primerci u rezervnoj kopiji pružaoca usluge mogu ostati do kraja tog ciklusa čuvanja.
 
 ## 7. Deca i roditelji/staratelji
 
